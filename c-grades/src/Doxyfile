@@ -1,0 +1,23 @@
+# Doxygen configuration: only the public headers are documented. The XML
+# output is read by Sphinx (breathe), see docs/conf.py.
+PROJECT_NAME           = "c-grades"
+PROJECT_BRIEF          = "Weighted average of the best grades of students"
+OUTPUT_DIRECTORY       = $(DOXYGEN_OUTPUT_DIR)
+INPUT                  = grades
+FILE_PATTERNS          = *.h
+RECURSIVE              = NO
+GENERATE_HTML          = NO
+GENERATE_LATEX         = NO
+GENERATE_XML           = YES
+XML_PROGRAMLISTING     = NO
+EXTRACT_ALL            = NO
+EXTRACT_STATIC         = NO
+JAVADOC_AUTOBRIEF      = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+MARKDOWN_SUPPORT       = YES
+QUIET                  = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = NO
+WARN_AS_ERROR          = NO

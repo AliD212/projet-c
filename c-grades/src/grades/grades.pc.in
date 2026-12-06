@@ -1,0 +1,12 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: grades
+Description: Weighted average of the best grades of students, CSV, binary and SVG histograms
+Version: @PROJECT_VERSION@
+
+Requires:
+Libs: -L${libdir} -lgrades -lm
+Cflags: -I${includedir}

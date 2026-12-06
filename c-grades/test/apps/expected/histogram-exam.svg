@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="sans-serif" style="background:#ffffff">
+  <title>Exam</title>
+  <text x="400" y="36" font-size="22" text-anchor="middle" font-weight="bold">Exam</text>
+  <text x="400" y="58" font-size="14" text-anchor="middle" fill="#555555">Total: 3 students</text>
+  <line x1="80" y1="430.00" x2="770" y2="430.00" stroke="#dddddd"/>
+  <line x1="75" y1="430.00" x2="80" y2="430.00" stroke="#000000"/>
+  <text x="72" y="434.00" font-size="12" text-anchor="end">0</text>
+  <line x1="80" y1="80.00" x2="770" y2="80.00" stroke="#dddddd"/>
+  <line x1="75" y1="80.00" x2="80" y2="80.00" stroke="#000000"/>
+  <text x="72" y="84.00" font-size="12" text-anchor="end">1</text>
+  <line x1="80" y1="80" x2="80" y2="430" stroke="#000000"/>
+  <line x1="80" y1="430" x2="770" y2="430" stroke="#000000"/>
+  <line x1="80.00" y1="430" x2="80.00" y2="435" stroke="#000000"/>
+  <text x="80.00" y="450" font-size="12" text-anchor="middle">0</text>
+  <line x1="149.00" y1="430" x2="149.00" y2="435" stroke="#000000"/>
+  <text x="149.00" y="450" font-size="12" text-anchor="middle">2</text>
+  <line x1="218.00" y1="430" x2="218.00" y2="435" stroke="#000000"/>
+  <text x="218.00" y="450" font-size="12" text-anchor="middle">4</text>
+  <line x1="287.00" y1="430" x2="287.00" y2="435" stroke="#000000"/>
+  <text x="287.00" y="450" font-size="12" text-anchor="middle">6</text>
+  <line x1="356.00" y1="430" x2="356.00" y2="435" stroke="#000000"/>
+  <text x="356.00" y="450" font-size="12" text-anchor="middle">8</text>
+  <line x1="425.00" y1="430" x2="425.00" y2="435" stroke="#000000"/>
+  <text x="425.00" y="450" font-size="12" text-anchor="middle">10</text>
+  <line x1="494.00" y1="430" x2="494.00" y2="435" stroke="#000000"/>
+  <text x="494.00" y="450" font-size="12" text-anchor="middle">12</text>
+  <line x1="563.00" y1="430" x2="563.00" y2="435" stroke="#000000"/>
+  <text x="563.00" y="450" font-size="12" text-anchor="middle">14</text>
+  <line x1="632.00" y1="430" x2="632.00" y2="435" stroke="#000000"/>
+  <text x="632.00" y="450" font-size="12" text-anchor="middle">16</text>
+  <line x1="701.00" y1="430" x2="701.00" y2="435" stroke="#000000"/>
+  <text x="701.00" y="450" font-size="12" text-anchor="middle">18</text>
+  <line x1="770.00" y1="430" x2="770.00" y2="435" stroke="#000000"/>
+  <text x="770.00" y="450" font-size="12" text-anchor="middle">20</text>
+  <rect x="82.76" y="430.00" width="63.48" height="0.00" fill="#4e79a7" stroke="#333333"><title>[0, 2) 0</title></rect>
+  <rect x="151.76" y="430.00" width="63.48" height="0.00" fill="#4e79a7" stroke="#333333"><title>[2, 4) 0</title></rect>
+  <rect x="220.76" y="430.00" width="63.48" height="0.00" fill="#4e79a7" stroke="#333333"><title>[4, 6) 0</title></rect>
+  <rect x="289.76" y="80.00" width="63.48" height="350.00" fill="#4e79a7" stroke="#333333"><title>[6, 8) 1</title></rect>
+  <text x="321.50" y="76.00" font-size="12" text-anchor="middle">1</text>
+  <rect x="358.76" y="430.00" width="63.48" height="0.00" fill="#4e79a7" stroke="#333333"><title>[8, 10) 0</title></rect>
+  <rect x="427.76" y="430.00" width="63.48" height="0.00" fill="#4e79a7" stroke="#333333"><title>[10, 12) 0</title></rect>
+  <rect x="496.76" y="430.00" width="63.48" height="0.00" fill="#4e79a7" stroke="#333333"><title>[12, 14) 0</title></rect>
+  <rect x="565.76" y="80.00" width="63.48" height="350.00" fill="#4e79a7" stroke="#333333"><title>[14, 16) 1</title></rect>
+  <text x="597.50" y="76.00" font-size="12" text-anchor="middle">1</text>
+  <rect x="634.76" y="430.00" width="63.48" height="0.00" fill="#4e79a7" stroke="#333333"><title>[16, 18) 0</title></rect>
+  <rect x="703.76" y="80.00" width="63.48" height="350.00" fill="#4e79a7" stroke="#333333"><title>[18, 20] 1</title></rect>
+  <text x="735.50" y="76.00" font-size="12" text-anchor="middle">1</text>
+</svg>

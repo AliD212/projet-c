@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="sans-serif" style="background:#ffffff">
+  <title>Exam</title>
+  <text x="400" y="36" font-size="22" text-anchor="middle" font-weight="bold">Exam</text>
+  <text x="400" y="58" font-size="14" text-anchor="middle" fill="#555555">Total: 3 students</text>
+  <line x1="80" y1="430.00" x2="770" y2="430.00" stroke="#dddddd"/>
+  <line x1="75" y1="430.00" x2="80" y2="430.00" stroke="#000000"/>
+  <text x="72" y="434.00" font-size="12" text-anchor="end">0</text>
+  <line x1="80" y1="313.33" x2="770" y2="313.33" stroke="#dddddd"/>
+  <line x1="75" y1="313.33" x2="80" y2="313.33" stroke="#000000"/>
+  <text x="72" y="317.33" font-size="12" text-anchor="end">1</text>
+  <line x1="80" y1="196.67" x2="770" y2="196.67" stroke="#dddddd"/>
+  <line x1="75" y1="196.67" x2="80" y2="196.67" stroke="#000000"/>
+  <text x="72" y="200.67" font-size="12" text-anchor="end">2</text>
+  <line x1="80" y1="80.00" x2="770" y2="80.00" stroke="#dddddd"/>
+  <line x1="75" y1="80.00" x2="80" y2="80.00" stroke="#000000"/>
+  <text x="72" y="84.00" font-size="12" text-anchor="end">3</text>
+  <line x1="80" y1="80" x2="80" y2="430" stroke="#000000"/>
+  <line x1="80" y1="430" x2="770" y2="430" stroke="#000000"/>
+  <line x1="80.00" y1="430" x2="80.00" y2="435" stroke="#000000"/>
+  <text x="80.00" y="450" font-size="12" text-anchor="middle">0</text>
+  <line x1="770.00" y1="430" x2="770.00" y2="435" stroke="#000000"/>
+  <text x="770.00" y="450" font-size="12" text-anchor="middle">20</text>
+  <rect x="107.60" y="80.00" width="634.80" height="350.00" fill="#4e79a7" stroke="#333333"><title>[0, 20] 3</title></rect>
+  <text x="425.00" y="76.00" font-size="12" text-anchor="middle">3</text>
+</svg>
